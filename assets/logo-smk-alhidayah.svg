@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <!-- Latar belakang lingkaran hijau -->
+  <circle cx="250" cy="250" r="240" fill="#2E7D32" stroke="#fff" stroke-width="10"></circle>
+
+  <!-- Roda gigi luar -->
+  <circle cx="250" cy="250" r="200" fill="none" stroke="#fff" stroke-width="15" stroke-dasharray="20,20"></circle>
+
+  <!-- Buku terbuka -->
+  <path d="M150 300 Q180 250 250 260 Q320 250 350 300 L350 360 Q320 330 250 340 Q180 330 150 360 Z" fill="#fff"></path>
+
+  <!-- Obor (api) -->
+  <path d="M240 180 Q250 140 270 160 Q260 120 240 120 Q220 120 210 160 Q230 140 240 180 Z" fill="#FBC02D"></path>
+  <rect x="235" y="180" width="15" height="60" fill="#795548"></rect>
+
+  <!-- Bulan sabit Islami -->
+  <path d="M320 180 A80 80 0 1 1 260 260 A60 60 0 1 0 320 180 Z" fill="#fff"></path>
+
+  <!-- Teks Nama Sekolah -->
+  <text x="50%" y="470" text-anchor="middle" font-family="Poppins, sans-serif" font-size="28" fill="#fff" font-weight="bold">
+    SMK AL-HIDAYAH
+  </text>
+</svg>

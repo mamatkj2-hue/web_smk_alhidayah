@@ -1,0 +1,173 @@
+/* Reset & dasar */
+* {margin:0; padding:0; box-sizing:border-box;}
+body {
+  font-family:'Poppins', sans-serif;
+  line-height:1.6;
+  background:#f4f4f4;
+  color:#333;
+}
+
+/* HEADER */
+.header {
+  display:flex; justify-content:space-between; align-items:center;
+  padding:15px 20px; background:rgba(46,125,50,0.9);
+  position: fixed; width:100%; top:0; z-index:100;
+  backdrop-filter: blur(8px);
+}
+.header .logo {width:70px;}
+.nav-menu {list-style:none; display:flex; gap:15px;}
+.nav-menu li a {color:#fff; text-decoration:none; font-weight:600; transition:0.3s;}
+.nav-menu li a:hover {color:#FBC02D;}
+.hamburger {display:none; font-size:24px; background:none; border:none; color:#fff; cursor:pointer;}
+
+/* HERO */
+.hero {
+  position:relative;
+  background:url('assets/images/hero-school.jpg') center/cover no-repeat;
+  height:90vh; display:flex; align-items:center; justify-content:center; text-align:center; color:#fff;
+}
+.hero::after {
+  content:"";
+  position:absolute;
+  top:0; left:0; width:100%; height:100%;
+  background:rgba(0,0,0,0.4); /* overlay gelap */
+}
+.hero-text {
+  position:relative;
+  z-index:2;
+  max-width:700px;
+  animation:fadeIn 1.5s ease-out;
+}
+.hero h1 {font-size:2.5rem; margin-bottom:15px; line-height:1.3;}
+.hero p {font-size:1.2rem; margin-bottom:20px;}
+.btn {
+  padding:12px 25px;
+  background:#FBC02D;
+  color:#2E7D32;
+  text-decoration:none;
+  font-weight:bold;
+  border-radius:8px;
+  transition:0.3s;
+}
+.btn:hover {background:#ffca28; transform:translateY(-3px);}
+
+/* PROFIL */
+.profil {padding:80px 20px; text-align:center; background:#e8f5e9;}
+.profil h2 {margin-bottom:40px; font-size:2rem;}
+.profil-cards {
+  display:grid;
+  grid-template-columns:1fr;
+  gap:20px;
+}
+.profil-cards .card {
+  padding:25px;
+  background:#fff;
+  border-radius:15px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+  font-size:1.1rem;
+  transition:0.3s;
+}
+.profil-cards .card:hover {transform:translateY(-5px); box-shadow:0 12px 25px rgba(0,0,0,0.15);}
+
+/* PROGRAM KEAHLIAN */
+.program {padding:80px 20px; text-align:center;}
+.program h2 {margin-bottom:40px; font-size:2rem;}
+.program-cards {
+  display:grid;
+  grid-template-columns:1fr;
+  gap:25px;
+}
+.program-cards .card {
+  background:#fff;
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+.program-cards .card img {width:100%; height:200px; object-fit:cover;}
+.program-cards .card h3 {padding:15px; font-size:1.2rem; font-weight:600; background:#f1f8e9;}
+.program-cards .card:hover {transform:translateY(-5px); box-shadow:0 12px 25px rgba(0,0,0,0.15);}
+
+/* FASILITAS */
+.fasilitas {padding:80px 20px; text-align:center; background:#e8f5e9;}
+.fasilitas h2 {margin-bottom:40px; font-size:2rem;}
+.carousel {
+  display:flex; overflow-x:auto; gap:20px; padding:10px 0;
+  scroll-snap-type: x mandatory;
+}
+.carousel img {
+  flex:0 0 auto;
+  width:300px;
+  height:200px;
+  border-radius:15px;
+  object-fit:cover;
+  scroll-snap-align:start;
+  transition:0.3s;
+}
+.carousel img:hover {transform:scale(1.05);}
+
+/* TESTIMONI */
+.testimoni {padding:80px 20px; text-align:center;}
+.testimoni h2 {margin-bottom:40px; font-size:2rem;}
+.slider {
+  display:flex; overflow-x:auto; gap:20px;
+  scroll-snap-type: x mandatory;
+}
+.slide {
+  flex:0 0 300px;
+  min-height:150px;
+  background:#fff;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+  scroll-snap-align:start;
+  transition:0.3s;
+}
+.slide:hover {transform:translateY(-5px); box-shadow:0 12px 25px rgba(0,0,0,0.15);}
+
+/* PENDAFTARAN */
+.pendaftaran {padding:80px 20px; text-align:center; background:#f1f8e9;}
+.pendaftaran h2 {margin-bottom:40px; font-size:2rem;}
+.pendaftaran form {
+  display:flex; flex-direction:column; gap:20px;
+  max-width:500px; margin:0 auto;
+}
+.pendaftaran input, .pendaftaran select {
+  padding:12px;
+  border-radius:8px;
+  border:1px solid #ccc;
+  font-size:1rem;
+}
+.pendaftaran .btn {width:100%; background:#FBC02D; color:#2E7D32; border:none; font-weight:bold; transition:0.3s;}
+.pendaftaran .btn:hover {background:#ffca28; transform:translateY(-3px);}
+
+/* FOOTER */
+.footer {
+  padding:30px 20px;
+  background:#2E7D32;
+  color:#fff;
+  text-align:center;
+}
+.footer .socials a {
+  color:#fff; text-decoration:none; margin:0 10px;
+  transition:0.3s;
+}
+.footer .socials a:hover {color:#FBC02D;}
+
+/* ANIMASI */
+@keyframes fadeIn {
+  from {opacity:0; transform:translateY(20px);}
+  to {opacity:1; transform:translateY(0);}
+}
+
+/* RESPONSIVE */
+@media(min-width:768px){
+  .hamburger {display:none;}
+  .nav-menu {display:flex; gap:20px;}
+  .profil-cards {grid-template-columns:repeat(2,1fr);}
+  .program-cards {grid-template-columns:repeat(3,1fr);}
+}
+@media(max-width:767px){
+  .nav-menu {display:none; flex-direction:column; gap:10px; background:rgba(46,125,50,0.95); position:absolute; top:70px; right:0; width:200px; padding:20px; border-radius:8px;}
+  .nav-menu.active {display:flex;}
+}

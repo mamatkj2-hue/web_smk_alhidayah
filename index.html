@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMK Al-Hidayah</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <img src="assets/logo-smk-alhidayah.svg" alt="Logo SMK Al-Hidayah" class="logo">
+    <nav class="nav">
+      <button class="hamburger">&#9776;</button>
+      <ul class="nav-menu">
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#program">Program</a></li>
+        <li><a href="#fasilitas">Fasilitas</a></li>
+        <li><a href="#testimoni">Testimoni</a></li>
+        <li><a href="#pendaftaran">Pendaftaran</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>SMK Al-Hidayah – Mencetak Generasi Siap Kerja & Berakhlak Mulia</h1>
+      <p>Pendaftaran Tahun Ajaran 2025/2026 telah dibuka!</p>
+      <a href="#pendaftaran" class="btn">Daftar Sekarang</a>
+    </div>
+  </section>
+
+  <!-- PROFIL SEKOLAH -->
+  <section id="profil" class="profil">
+    <h2>Mengapa Memilih SMK Al-Hidayah?</h2>
+    <div class="profil-cards">
+      <div class="card">🎓 Tenaga Pendidik Kompeten</div>
+      <div class="card">🏫 Fasilitas Lengkap</div>
+      <div class="card">🤝 Kerjasama Industri</div>
+      <div class="card">💼 Penyaluran Kerja</div>
+    </div>
+  </section>
+
+  <!-- PROGRAM KEAHLIAN -->
+  <section id="program" class="program">
+    <h2>Program Keahlian Unggulan</h2>
+    <div class="program-cards">
+      <div class="card">
+        <img src="assets/images/program1.jpg" alt="Teknik Komputer & Jaringan">
+        <h3>Teknik Komputer & Jaringan</h3>
+      </div>
+      <div class="card">
+        <img src="assets/images/program2.jpg" alt="Multimedia">
+        <h3>Multimedia</h3>
+      </div>
+      <div class="card">
+        <img src="assets/images/program3.jpg" alt="Akuntansi">
+        <h3>Akuntansi</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- FASILITAS -->
+  <section id="fasilitas" class="fasilitas">
+    <h2>Fasilitas Modern</h2>
+    <div class="carousel">
+      <img src="assets/images/fasilitas1.jpg" alt="Laboratorium">
+      <img src="assets/images/fasilitas2.jpg" alt="Bengkel">
+      <img src="assets/images/fasilitas3.jpg" alt="Studio Multimedia">
+    </div>
+  </section>
+
+  <!-- TESTIMONI -->
+  <section id="testimoni" class="testimoni">
+    <h2>Testimoni Alumni</h2>
+    <div class="slider">
+      <div class="slide">"SMK Al-Hidayah membekali saya dengan keterampilan kerja nyata!" – Ani, Alumni</div>
+      <div class="slide">"Guru-guru sangat profesional dan fasilitasnya lengkap." – Budi, Alumni</div>
+    </div>
+  </section>
+
+  <!-- FORM PENDAFTARAN -->
+  <section id="pendaftaran" class="pendaftaran">
+    <h2>Daftar Sekarang</h2>
+    <form action="#" method="post">
+      <input type="text" name="nama" placeholder="Nama Lengkap" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="tel" name="hp" placeholder="Nomor HP" required>
+      <select name="jurusan" required>
+        <option value="">Pilih Program Keahlian</option>
+        <option value="tkj">Teknik Komputer & Jaringan</option>
+        <option value="multimedia">Multimedia</option>
+        <option value="akuntansi">Akuntansi</option>
+      </select>
+      <input type="text" name="asal" placeholder="Asal Sekolah" required>
+      <button type="submit" class="btn">Kirim Pendaftaran</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>SMK Al-Hidayah - Alamat: Jl. Pendidikan No.1, Cirebon</p>
+    <p>Email: info@smkalhidayah.sch.id | Telp: (0231) 123456</p>
+    <div class="socials">
+      <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">YouTube</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
